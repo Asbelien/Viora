@@ -2,6 +2,7 @@ local.properties
 .kotlin/
 .idea/
 *.iml
+~$*
 .gradle
 /local.properties
 /.idea/caches
