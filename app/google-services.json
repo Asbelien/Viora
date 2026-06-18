@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "941885441803",
+    "project_id": "viora-f0835",
+    "storage_bucket": "viora-f0835.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:941885441803:android:3d38215e1065ff329c040e",
+        "android_client_info": {
+          "package_name": "com.tecsup.viora"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "941885441803-kq0ojtn1t4dnfqe0bdn1mp6tpimmo2m1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tecsup.viora",
+            "certificate_hash": "3485398d1dc747e99b1cab04f9add381bfdb3f90"
+          }
+        },
+        {
+          "client_id": "941885441803-0i1igehnbob6afg09k8g35e25civ5o3i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1llQg1NctTh1UrwzcEjTXd_NDTr1Rjvk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "941885441803-0i1igehnbob6afg09k8g35e25civ5o3i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
